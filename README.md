@@ -40,21 +40,25 @@ Mindset    : Learn something new every day.
 
 ## `> featured_projects`
 
-| Project | Description |
-|---|---|
-| 🎬 CineScope | Graph-based movie recommendation system using Neo4j |
-| 🧠 ParseMind | AI-powered project |
-| 🌱 EcoQuest | Sustainability-focused interactive game |
-
-## `> github_statistics`
-
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=durggadk28&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=110D1C&title_color=C4A7FF&icon_color=BFA6FF&text_color=D8CCF0" />
+<a href="https://github.com/durggadk28/cinescope-neo4j">
+<img src="https://img.shields.io/badge/CineScope-Graph%20Based%20Movie%20Recommendation-38245C?style=for-the-badge&logo=neo4j&logoColor=C4A7FF" />
+</a>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=durggadk28&layout=compact&theme=midnight-purple&hide_border=true&bg_color=110D1C&title_color=C4A7FF&text_color=D8CCF0" />
+<a href="YOUR_PARSEMIND_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/ParseMind-AI%20Study%20Companion-38245C?style=for-the-badge&logo=github&logoColor=C4A7FF" />
+</a>
+
+<a href="YOUR_WEATHER_STATION_REPOSITORY_LINK">
+<img src="https://img.shields.io/badge/Smart%20IoT%20Weather%20Station-Weather%20Monitoring-38245C?style=for-the-badge&logo=arduino&logoColor=C4A7FF" />
+</a>
 
 </div>
+
+- 🎬 **CineScope** — A graph-based movie recommendation and ticket booking system built using Neo4j.
+- 🧠 **ParseMind** — An AI-powered study companion web app designed to make learning more accessible and help students study smarter.
+- 🌦️ **Smart IoT Weather Station** — An IoT-based project focused on real-time weather monitoring.
 
 ## `> contribution_activity`
 
