@@ -70,17 +70,19 @@ Mindset    : Learn something new every day.
 
 ## `> connect`
 
+
 <div align="center">
 
 <a href="https://github.com/durggadk28">
 <img src="https://img.shields.io/badge/GitHub-110D1C?style=for-the-badge&logo=github&logoColor=C4A7FF" />
 </a>
 
-<a href="https://www.linkedin.com/">
+<a href="https://www.linkedin.com/in/durgga-dk/">
 <img src="https://img.shields.io/badge/LinkedIn-110D1C?style=for-the-badge&logo=linkedin&logoColor=C4A7FF" />
 </a>
 
 </div>
+
 
 <div align="center">
 
