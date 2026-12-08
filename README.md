@@ -46,11 +46,11 @@ Mindset    : Learn something new every day.
 <img src="https://img.shields.io/badge/CineScope-Graph%20Based%20Movie%20Recommendation-38245C?style=for-the-badge&logo=neo4j&logoColor=C4A7FF" />
 </a>
 
-<a href="YOUR_PARSEMIND_REPOSITORY_LINK">
+<a href="https://github.com/durggadk28/parseMind">
 <img src="https://img.shields.io/badge/ParseMind-AI%20Study%20Companion-38245C?style=for-the-badge&logo=github&logoColor=C4A7FF" />
 </a>
 
-<a href="YOUR_WEATHER_STATION_REPOSITORY_LINK">
+<a href="https://github.com/durggadk28/Smart-IOT-Weather-Station">
 <img src="https://img.shields.io/badge/Smart%20IoT%20Weather%20Station-Weather%20Monitoring-38245C?style=for-the-badge&logo=arduino&logoColor=C4A7FF" />
 </a>
 
